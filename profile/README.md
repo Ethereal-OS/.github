@@ -9,7 +9,7 @@
 | Android Version | Ethereal Version | Security Patch Level |
 |------------------|-----------------------|-----------------------|
 | Android 13       | AURA | 1 December 2025 |
-| Android 14       | ELEGANCE | 1 December 2025 |
+| Android 14       | ELEGANCE | 1 December 2026 |
 | Android 15       | ATHERA | In Progress |
 
 ## Download Now
